@@ -24,15 +24,14 @@ body{
 }
 
 .container{
-    width: 95%;
+    width: 90%;
 }
 
 /* navbar section */
 
 .navbar{
     display:flex;
-    padding:2em;
-    margin:0 2em;
+    padding:1em;
     align-items: center;
     gap:2em;
     background-color: transparent;
@@ -51,11 +50,13 @@ body{
 
 /*search button and theme color */
 .search-container{
+    display:flex;
+    width: 100%;
     position: relative;
 }
 .search-bar{
     margin:0 auto;
-    width: clamp(400px,50vw,550px);
+    width: clamp(400px,50vw,450px);
     height: 40px;
     background-color: rgba(10, 10, 10, 0.932);
     transition: border 0.3s ease-in-out;
